@@ -20,5 +20,7 @@ Draw insights from this data using kibana and create visuals to answer some basi
 
 <img width="1440" alt="hit_count" src="https://user-images.githubusercontent.com/42550664/201442569-307f7a45-a7bb-4aff-b97e-58edb802a8e3.png">
 
+<img width="1005" alt="pie_chart_violation_type" src="https://user-images.githubusercontent.com/42550664/201443293-ff2536e7-74b3-4375-9159-85b92e5e37b9.png">
+
 
 
